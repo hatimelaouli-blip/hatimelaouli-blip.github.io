@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hatim Elaouli | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+particlesJS("particles-js", {
+  "particles": {
+    "number": {
+      "value": 80
+    },
+    "color": {
+      "value": "#ff5a00"
+    },
+    "shape": {
+      "type": "circle"
+    },
+    "opacity": {
+      "value": 0.5
+    },
+    "size": {
+      "value": 3
+    },
+    "line_linked": {
+      "enable": true,
+      "distance": 150,
+      "color": "#ff5a00",
+      "opacity": 0.4,
+      "width": 1
+    },
+    "move": {
+      "enable": true,
+      "speed": 2
+    }
+  },
+  "interactivity": {
+    "detect_on": "canvas",
+    "events": {
+      "onhover": {
+        "enable": true,
+        "mode": "repulse"
+      }
+    }
+  }
+});
+</script>
+<script>
+const buttons = document.querySelectorAll('.tab-btn');
+const contents = document.querySelectorAll('.tab-content');
+
+buttons.forEach(button => {
+  button.addEventListener('click', () => {
+    
+    // remove active
+    buttons.forEach(btn => btn.classList.remove('active'));
+    contents.forEach(content => content.classList.remove('active'));
+
+    // add active
+    button.classList.add('active');
+    document.getElementById(button.dataset.tab).classList.add('active');
+  });
+});
+</script>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <h2 class="logo">Hatim.</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="btn-small">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1>Future <span>Cybersecurity</span><br>Specialist</h1>
+      <p>
+        Hi, I'm Hatim Elaouli, a DUT student at EST FES,
+        passionate about networking, cybersecurity,
+        and protecting digital systems.
+      </p>
+      <a href="#contact" class="btn-main">Contact Me</a>
+    </div>
+
+    <div class="hero-box">
+      <div class="card">
+        <h3>Student Profile</h3>
+        <p><strong>School:</strong> EST FES</p>
+        <p><strong> Program : </strong> Network Management and security </p>
+        <p><strong>Degree:</strong> DUT</p>
+        <p><strong>Location:</strong> Fes, Morocco</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      I am currently studying at EST FES pursuing a DUT degree.
+      I focus on cybersecurity fundamentals, network security,
+      and system protection. I continuously improve my skills
+      through practical labs and research.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="section light">
+  <div class="container">
+    <h2>Technical Skills</h2>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="network">Networking</button>
+      <button class="tab-btn" data-tab="cyber">Cybersecurity</button>
+      <button class="tab-btn" data-tab="systems">Systems</button>
+    </div>
+
+    <div class="tab-wrapper">
+
+      <div class="tab-content active" id="network">
+        <div class="skill-grid">
+          <div class="flash-card">
+            <h3>Network Architecture</h3>
+            <p>Designing structured LAN/WAN environments with proper segmentation and scalability.</p>
+          </div>
+          <div class="flash-card">
+            <h3>Routing & Switching</h3>
+            <p>Configuring routers, VLANs and switches for optimized traffic flow.</p>
+          </div>
+          <div class="flash-card">
+            <h3>TCP/IP</h3>
+            <p>Deep understanding of OSI model, IP addressing, subnetting and protocols.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="cyber">
+        <div class="skill-grid">
+          <div class="flash-card">
+            <h3>Penetration Testing</h3>
+            <p>Basic ethical hacking techniques and vulnerability discovery.</p>
+          </div>
+          <div class="flash-card">
+            <h3>Firewall Management</h3>
+            <p>Configuring and securing network access points against threats.</p>
+          </div>
+          <div class="flash-card">
+            <h3>Threat Analysis</h3>
+            <p>Identifying attack vectors and strengthening system defenses.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="systems">
+        <div class="skill-grid">
+          <div class="flash-card">
+            <h3>Linux Administration</h3>
+            <p>User management, file permissions and server configuration.</p>
+          </div>
+          <div class="flash-card">
+            <h3>Bash Scripting</h3>
+            <p>Automation of system tasks and workflow optimization.</p>
+          </div>
+          <div class="flash-card">
+            <h3>Virtualization</h3>
+            <p>Managing virtual machines for lab environments and testing.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Let's Connect</h2>
+
+    <div class="contact-box">
+      <p><strong>Full Name:</strong> Hatim Elaouli</p>
+      <p><strong>Email:</strong> hatimelaouli2@gmail.com</p>
+      <p><strong>Location:</strong> Fes, Morocco</p>
+      <p><strong>Instagram:</strong> @hatim_elaouli</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Hatim Elaouli |</p>
+</footer>
+
+</body>
+<div id="particles-js"></div>
+
+</html>
